@@ -1,0 +1,2 @@
+# nx_mcu
+GD32F303RCT6
